@@ -1,1 +1,5 @@
-# Követelmények
+# Nem-funkcionális követelmények
+2 * 1 kB csomag fogadása  / sec
+
+
+# Funkcionális követemények
