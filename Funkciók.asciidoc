@@ -2,6 +2,8 @@
 DHT, Rail, Train, Camera, Fény
 
 ###### Lokális beavatkozás
-Lámpa(sötét esetén ha jön a vonat felkapcsol), Szemafor, Relé (pl kisiklott vonat esetén)
-
+Lámpa(sötét esetén ha jön a vonat felkapcsol)
+Szemafor
+Relé (pl kisiklott vonat esetén)
+Oled kijelző vezérlése (Live menetrend)
 ###### Vezérlés kívülről
