@@ -1,7 +1,7 @@
 ###### Adatok begyűtése
-DHT, Rail, Train, Camera
+DHT, Rail, Train, Camera, Fény
 
 ###### Lokális beavatkozás
-Lámpa, Szemafor, Relé (pl kisiklott vonat esetén)
+Lámpa(sötét esetén ha jön a vonat felkapcsol), Szemafor, Relé (pl kisiklott vonat esetén)
 
 ###### Vezérlés kívülről
