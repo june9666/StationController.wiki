@@ -1,0 +1,5 @@
+# DataCollector
+Több szálú adatgyűjtő
+Portonként külön Data típussal
+
+# Processor
