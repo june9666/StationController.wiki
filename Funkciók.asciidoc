@@ -1,6 +1,5 @@
-# Funkciók
 ###### Adatok begyűtése
 DHT, Rail, Train, Camera
 ###### Lokális beavatkozás
-Lámpa, Szemafor, Relé
+Lámpa, Szemafor, Relé (pl kisiklott vonat esetén)
 ###### Vezérlés kívülről
