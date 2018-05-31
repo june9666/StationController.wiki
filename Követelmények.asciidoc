@@ -2,3 +2,6 @@
 
 2 * 1 kB csomag fogadása  / sec
 1s késleltetés
+
+#### Rendszerarchitektúra
+fix ipcímek
